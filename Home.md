@@ -24,9 +24,11 @@ This is the initial stab at overall requirements / goals / objectives for this a
   * Who, what, when.
 * Visualize
   * Display the who, what, when in a table.
+* Use JSON as its format for communication with the front-end
 
 ## Additionals
 * The GUI is a secondary focus, but nobody likes an ugly GUI. I recommend [bootstrap](http://getbootstrap.com/) for making simple but easy to look at web interfaces. However, the main focus is absolutely on the backend.
+* Research and consider using the Typesafe Config library for all of your configuration needs
 * Please feel free to make any suggestion about anything. If you think something would be cool, it probably will be, and we can add it the backlog/roadmap. Worst case is we don't get to it. 
 
 
