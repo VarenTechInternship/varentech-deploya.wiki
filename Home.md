@@ -14,7 +14,7 @@ This is the initial stab at overall requirements / goals / objectives for this a
   * This interface/class can be implemented/extended to enhance the functionality.
 * Java
 * SQLite
-  * This is only acceptable if the implementation is 100% java. I don't believe this will be a problem.
+  * This is only acceptable if the implementation is 100% java.
 * Maven
 
 ## The app shall
