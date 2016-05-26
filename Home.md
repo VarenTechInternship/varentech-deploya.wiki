@@ -17,7 +17,7 @@ This is the initial stab at overall requirements / goals / objectives for this a
   * This is only acceptable if the implementation is 100% java.
 * Maven
 * Jetty
-* Log4J with SLF4J
+* Logback with SLF4J
 
 ## The app shall
 * Allow executables / packaged code to be uploaded to a remote system.
