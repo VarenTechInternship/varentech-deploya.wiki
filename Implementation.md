@@ -1,3 +1,8 @@
+Maven Build Automation Tool:
+* Used for easily adding our dependencies
+* Easily update our dependencies if newer versions come out. 
+
+
 SQLite Database:
 * Self-contained and server less. 
 * It is fast and efficient 
