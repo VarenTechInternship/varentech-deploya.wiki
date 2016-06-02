@@ -15,4 +15,14 @@ Jetty Servlet Container:
 * Allows for the ability to upload files to connected server.
 * No uber-jar, unlike Tomcat :(
 
+Jersey RESTful Interface:
+* Easily used with Jetty.
+* Used to GET, PUT, POST, and DELETE  using HTTP methods
+* Java API, so it's perfect for our Java project.
+
+Bootstrap Framework:
+* Easy to create a front-end
+* Leaves us to focus more on the back-end functionality
+
+
 Spring Framework:
