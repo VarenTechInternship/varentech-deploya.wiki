@@ -24,5 +24,8 @@ Bootstrap Framework:
 * Easy to create a front-end
 * Leaves us to focus more on the back-end functionality
 
+Logging:
+* SLF4J: A simple facade for various logging framework.
+* Logback: Better performance, less memory consumption, automatic reloading of configuration files, and filter capabilities.
 
 Spring Framework:
